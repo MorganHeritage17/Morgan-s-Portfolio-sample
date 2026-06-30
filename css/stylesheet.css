@@ -1,0 +1,124 @@
+:root {
+    --main-bg-color:#fff;
+    --secondary-bg-color: #333;
+}
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family:Lucida Sans;
+    font-size:medium ;
+    background-color: var(--main-bg-color);
+}
+h1 {
+    color:yellow;
+    font-size:65px;
+    font-family:bold Sans-Serif;
+}   
+h2 {
+    color:blueviolet;
+    font-size:45px;
+    font-family:underline Times New Roman;
+} 
+img {
+    border-radius: 75px;
+}
+p{
+    width:550px;
+}
+ul{
+    background-color:#FFCC99;
+}
+li{
+    text-decoration:dotted;
+    font-style: italic;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--secondary-bg-color);
+    color: var(--main-bg-color);
+    padding: 1rem;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    margin-right: 20px;
+}
+
+nav ul li {
+    margin: 0 5px;
+}
+
+nav a {
+    border: 2px solid black ;
+    padding: 5px;
+    text-decoration: none;
+    font-size: 1.5em;
+    color: var(--main-bg-color);
+}
+
+nav a:hover {
+    color: #333;
+    background:#fff;
+    transition:all 0.5s ease-in-out;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 200%;
+    left: 0;
+    background: #dfdbdb;
+    min-width: 200px;
+    z-index: 1000;
+}
+
+.nav-item:hover > .dropdown {
+    display: flex;
+    flex-direction: column;
+}
+#about{
+    background-image: url(../photos/8ad6fb72e7f0a7f5ac314550350dcadd.jpg);
+    color:--main-bg-color;
+    text-align:left;
+    padding: 20px;
+}
+.project-gallery {
+    display: flex;
+    flex-wrap: wrap;
+}
+.project-card {
+    min-width: 300px;
+    margin: 5px 30px;
+}
+.spinner {
+    height: 50px;
+    width: 50px;
+    border: 5px solid black;
+    border-radius: 50%;
+    border-top: 5px solid red;
+    animation: spin 1s linear ;
+}
+@media screen and (max-width: 600px) {
+    nav ul {
+        display: flex;
+        flex-direction: column;
+    }
+}
+@keyframes spin {
+    0% { 
+        transform: rotate(0deg); 
+    }
+    100% { 
+        transform: rotate(360deg); 
+    }
+}
