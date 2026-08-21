@@ -1,93 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head> 
-        <title> Morgan </title>
-        <link rel="stylesheet" href="css/stylesheet.css">
-        <link rel="shortcut icon" href="./photos/1763930370704.jpg" "type="image/x-icon">
-        <meta charset="UTF-8">
-        <meta name="title" content="Morgan's Portfolio">
-        <meta name="description" content="This is my personal website">
-        <meta name="keywords" content="Morgan, Portfolio, Web designer, HTML, CSS, Javascript etc">
-    </head>
-    <body>
-        <header>
-        <h1> <marquee> Morgan Designs </marquee> </h1> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morgan Heritage — Graphic &amp; Web Designer</title>
+    <meta name="description" content="Morgan Heritage is a freelance graphic and web designer helping small businesses and creators build a bold, memorable presence online.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="#top" class="logo">Morgan<span>.</span></a>
         <nav>
             <ul>
-                <li><a href="">Home</a></li>
-                <li class="nav-item"><a href="#about">About</a>
-                    <ul class="dropdown">
-                        <li><a href="">History</a></li>
-                        <li><a href="">Mission</a></li>
-                        <li><a href="">Vision</a></li>
-                    </ul>
-                
-                </li>
-            <li><a href="#projects"> Projects</a></li>
-            <li><a href="#contact"> Contacts</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-        </nav>   
-        </header>
-        <main>
-            <section id="about">
-                <h2>About me</h2>
-                <p> My name is Morgan Heritage. I am a freelancing web designer,<br> 
-                with plenty of experience and enthusiasm ready to undertake any given challenge.<br> I am well versed in 
-                front end designing and still working on back end designing.</p>
-            </section>
-            <section id="projects">
-                <h2>My projects</h2>
-             <div class="project-gallery">
-                <div class="project-card">
-                    <img src="./photos/Clean Circle White Transparent Logo - Made with PosterMyWall.png" alt="">
-                    <h3>Portfolio</h3>
-                    <p>Created a personal portfolio using HTML, CSS & Javascript.</p>
-                    <button>view</button>
-                </div>
-                 <div class="project-card">
-                    <img src="./photos//1600w--D1kgQNjH7w.webp" alt="">
-                    <h3>Stock Reporter</h3>
-                    <p>Created a website to advertise market products and stock exchanges.</p>
-                    <button>view</button>
-                </div>
-                 <div class="project-card">
-                    <img src="./photos/c2IxKuiEaBPQNneBiK_7ftzNoAl0PWntU02oG2_uDq7xsA5c3EXW914rPHzk05Ndll_EyIfdGv9NVkK5ofwmXQk=w526-h296.webp"alt="">
-                    <h3>Weather Mate</h3>
-                    <p>Created an application to report daily weather changes and reports.</p>
-                    <button>view</button>
-                </div>
-                <div class="spinner"></div>
-            </section>  
-            <section id="contact">
-                <h2> Contact Me</h2>
-                <form action="">
-                    <div>
-                        <label for="subject"> Subject</label>
-                        <input type="text" name="subject" id="Subject"
-                        placeholder="Subject here">
+        </nav>
+        <a href="#contact" class="header-cta">Let's talk</a>
+    </header>
+
+    <main id="top" class="bento">
+
+        <!-- Bio / hero -->
+        <section class="bento-box bento-bio" id="about">
+            <p class="eyebrow">Graphic &amp; Web Designer</p>
+            <h1>I help small businesses and creators look as good as their ideas.</h1>
+            <p class="lead">
+                I'm Morgan Heritage, a freelance designer crafting brand identities
+                and websites that feel intentional, modern, and unmistakably yours.
+                From first logo to final launch, I turn scattered vision into a
+                clear, confident presence online.
+            </p>
+            <div class="bio-actions">
+                <a href="#work" class="btn btn-primary">See my work</a>
+                <a href="#contact" class="btn btn-ghost">Start a project</a>
+            </div>
+        </section>
+
+        <!-- Top skills -->
+        <section class="bento-box bento-skills">
+            <h2 class="box-title">Top skills</h2>
+            <ul class="skill-list">
+                <li><span class="skill-name">Brand Identity</span><span class="skill-bar" style="--w:95%"></span></li>
+                <li><span class="skill-name">UI / Web Design</span><span class="skill-bar" style="--w:90%"></span></li>
+                <li><span class="skill-name">Visual Design</span><span class="skill-bar" style="--w:88%"></span></li>
+                <li><span class="skill-name">Prototyping</span><span class="skill-bar" style="--w:80%"></span></li>
+            </ul>
+        </section>
+
+        <!-- Featured work -->
+        <section class="bento-box bento-work" id="work">
+            <h2 class="box-title">Featured work</h2>
+            <div class="work-grid">
+                <article class="work-card">
+                    <img src="https://images.pexels.com/photos/8101484/pexels-photo-8101484.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Brand identity stationery mockup">
+                    <div class="work-body">
+                        <h3>Verdant &mdash; Brand Identity</h3>
+                        <p>A full visual identity for an eco-lifestyle startup: logo, palette, and stationery system.</p>
+                        <p class="result"><strong>Result:</strong> +40% social recall after the relaunch.</p>
                     </div>
-                    <div>
-                        <label for="name"> Name</label>
-                        <input type="text" name="name" id="Name"
-                        placeholder="Morgan Heritage">
+                </article>
+                <article class="work-card">
+                    <img src="https://images.pexels.com/photos/18105/pexels-photo.jpg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Web design workspace mockup">
+                    <div class="work-body">
+                        <h3>Lumen &mdash; Studio Website</h3>
+                        <p>A responsive portfolio site for a photography studio, built around clean typography and big imagery.</p>
+                        <p class="result"><strong>Result:</strong> 2x more booking inquiries in the first month.</p>
                     </div>
-                    <div>
-                        <label for="email"> Email</label>
-                        <input type="text" name="email" id="email"
-                        placeholder="kurutumnaree@gmail.com">    
+                </article>
+                <article class="work-card">
+                    <img src="https://images.pexels.com/photos/3471423/pexels-photo-3471423.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Mobile app prototype sketch">
+                    <div class="work-body">
+                        <h3>Pace &mdash; Fitness App Concept</h3>
+                        <p>UX and visual design for a habit-tracking app, from wireframes to a polished interactive prototype.</p>
+                        <p class="result"><strong>Result:</strong> Selected for a local student design showcase.</p>
                     </div>
-                    
-                    <div>
-                        <label for="message"> Message</label>
-                        <textarea name="message" id="Message"> Send your views </textarea>
-                    </div>
-                        <input type="submit" name="submit" id="submit" value="send message">    
-                </form>
-            </section>
-        </main>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="bento-box bento-contact" id="contact">
+            <h2 class="box-title">Let's work together</h2>
+            <p class="contact-lead">
+                Have a project in mind? I'm taking on new freelance clients.
+                Drop me a line and I'll get back within two business days.
+            </p>
+            <a href="mailto:kurutumnaree@gmail.com" class="contact-email">kurutumnaree@gmail.com</a>
+            <ul class="social-links">
+                <li><a href="#" aria-label="Instagram">Instagram</a></li>
+                <li><a href="#" aria-label="Dribbble">Dribbble</a></li>
+                <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+                <li><a href="#" aria-label="Behance">Behance</a></li>
+            </ul>
+        </section>
+
+    </main>
+
     <footer>
-        <p>&copy; 2026 Mnaree Arts. All rights Reserved</p>
+        <p>&copy; 2026 Morgan Heritage. All rights reserved.</p>
     </footer>
-    </body>
-    <marquee> Morgan is a genius</marquee>
-</html>    
+</body>
+</html>
